@@ -8,8 +8,8 @@
     "bootstrap": "4.5.0",
     "del": "5.1.0",
     "font-awesome": "4.7.0",
-    "gulp": "4.0.2",
-    "gulp-sass": "4.0.1",
+    "gulp": "5.0.1",
+    "gulp-sass": "6.0.1",
     "jquery": "3.5.1",
     "merge-stream": "1.0.1",
     "popper.js": "1.16.1"
